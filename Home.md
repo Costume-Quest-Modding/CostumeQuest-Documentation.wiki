@@ -1,0 +1,2 @@
+# Costume Quest Documentation
+Welcome to the Costume Quest Documentation! We aim to provide a high-quality documentation based on the internal workings of the games including Costume Quest, Costume Quest: Grubbins On Ice and Costume Quest 2.
