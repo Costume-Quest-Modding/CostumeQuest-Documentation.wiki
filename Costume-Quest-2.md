@@ -1,0 +1,1 @@
+Documentation for Costume Quest 2.
