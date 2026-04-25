@@ -1,6 +1,3 @@
-## Misc Information
-- Costume Quest is built using Double Fine Productions' in-house engine named Buddha.
-
 ## Constants script
 ```INITIAL_FREE_HIT_STRENGTH = 0.4     -- pail bash initial free-hit damage multiplier
  
@@ -150,3 +147,6 @@ end
  
 function onActionEnd()
 end
+
+## Misc Information
+- Costume Quest is built using Double Fine Productions' in-house engine named Buddha.
